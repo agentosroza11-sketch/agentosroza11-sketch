@@ -1,6 +1,6 @@
 <!-- Profile Banner -->
 <p align="center">
-  <img src="./banner.png" alt="Roza (Agentos) - Full Stack Web & Mobile Developer & AI Engineer" width="100%" />
+  <img src="./banner.jpeg" alt="Roza (Agentos) - Full Stack Web & Mobile Developer & AI Engineer" width="100%" />
 </p>
 
 <!-- Animated Typing SVG -->
